@@ -2,8 +2,9 @@
 <h3 align="center">Software Engineer @ Coforge</h3>
 
 <p align="center">
-I am working as a Software Engineer in the Data Engineering team at Coforge,<br>
-focusing on building reliable and scalable data solutions using Azure & Databricks.
+I am working as Software Engineer (Data & AI) building scalable data platforms and AI-driven solutions on Azure. Strong
+expertise in ETL pipelines, Databricks, and MSSQL, along with hands-on experience in Generative AI, NLP, clustering, and Machine
+Learning.
 </p>
 
 <p align="center">
