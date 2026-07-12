@@ -26,16 +26,16 @@ Learning.
 <a href="https://instagram.com/yourprofile" target="_blank">
 <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white" />
 </a>
-<a href="https://linkedin.com/in/yourprofile" target="_blank">
+<a href="https://linkedin.com/in/kartik-sharmaa" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" />
 </a>
-<a href="https://x.com/yourprofile" target="_blank">
+<a href="https://x.com/kartik_sharmaaa" target="_blank">
 <img src="https://img.shields.io/badge/X-000000?logo=x&logoColor=white" />
 </a>
-<a href="https://youtube.com/@yourchannel" target="_blank">
+<a href="https://youtube.com/@9to5.journey" target="_blank">
 <img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white" />
 </a>
-<a href="https://medium.com/@yourprofile" target="_blank">
+<a href="https://medium.com/@ksb40968" target="_blank">
 <img src="https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white" />
 </a>
 </p>
