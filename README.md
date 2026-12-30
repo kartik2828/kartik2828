@@ -6,30 +6,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:0F172A,50:1D4ED8,100:06B6D4&text=KARTIK%20SHARMA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20ENGINEERING%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=16&descAlignY=65&animation=fadeIn" />
 
-<br/>
-
-### Software Engineer @ Coforge
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Data+Platforms;Engineering+Cloud+Native+Solutions;Exploring+Generative+AI+%26+Agentic+AI;Turning+Complex+Data+Into+Intelligence" />
 
 <br/>
-
-<a href="https://linkedin.com/in/kartik-sharmaa">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://youtube.com/@9to5.journey">
-<img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-<a href="https://medium.com/@ksb40968">
-<img src="https://img.shields.io/badge/MEDIUM-121212?style=for-the-badge&logo=medium&logoColor=white"/>
-</a>
-<a href="https://x.com/kartik_sharmaaa">
-<img src="https://img.shields.io/badge/FOLLOW-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=kartik2828&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS"/>
 </div>
 
 ---
@@ -50,9 +29,6 @@ I enjoy working at the intersection of Data Engineering, Cloud Computing, and Ar
 > Turning complex data into intelligent solutions.
 
 ---
-
-## 🏆 Certifications & Professional Credentials
-
 ## 🏆 Certifications & Professional Credentials
 
 <div align="center">
@@ -95,10 +71,6 @@ Data Engineer Professional
 </td>
 </tr>
 </table>
-
----
-
-## 🧰 Technology Arsenal
 
 <div align="center">
 
@@ -143,32 +115,6 @@ Data Engineer Professional
 
 </div>
 
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<!-- Replace YOUR_PROJECT_1 and YOUR_PROJECT_2 with actual public repository names -->
-
-<a href="https://github.com/kartik2828/YOUR_PROJECT_1">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=kartik2828&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/kartik2828/YOUR_PROJECT_2">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=kartik2828&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-**Areas I'm building and exploring:**
-
-- ☁️ Azure Data Engineering & ETL Pipelines
-- 🤖 Generative AI & RAG Applications
-- 🧠 Machine Learning & NLP Solutions
-- ⚙️ Python Automation & Developer Tools
-
----
 
 ## 📊 GitHub Analytics
 
