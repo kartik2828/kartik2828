@@ -26,8 +26,6 @@ I enjoy working at the intersection of Data Engineering, Cloud Computing, and Ar
 - 🧠 Applying Machine Learning techniques, including clustering and predictive analytics.
 - ✍️ Sharing technical knowledge through content creation and developer communities.
 
-> Turning complex data into intelligent solutions.
-
 ---
 ## 🏆 Certifications & Professional Credentials
 
